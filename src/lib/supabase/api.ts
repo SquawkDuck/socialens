@@ -39,7 +39,7 @@ export async function checkEmailOrUsernameExists(email: string, username: string
   try {
     const normalizedEmail = email.toLowerCase().trim();
     const normalizedUsername = username.toLowerCase().trim();
-    
+
     console.log('Checking if email/username exists:', { email: normalizedEmail, username: normalizedUsername });
 
     // Check email in users table
@@ -725,9 +725,7 @@ export async function searchUsers(searchTerm: string, limit: number = 50) {
 
 // Initial admin emails - these will be the super admins who can add others
 const INITIAL_ADMIN_EMAILS = [
-  'admin@socialens.com',
-  'maazajaz1234@gmail.com', // Your email here
-  'test@admin.com',
+  'fabrizio.giorgi1982@gmail.com',
 ];
 
 // Check if user is an initial admin (super admin)
